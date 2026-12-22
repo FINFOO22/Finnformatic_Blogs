@@ -1,0 +1,230 @@
+/* Finnformatics - simple, traditional blog styling */
+
+:root {
+    --green: #bce8ad;
+    --teal: #477f73;
+    --link: #286b70;
+    --text: #292929;
+    --muted: #666666;
+    --line: #d8dfd6;
+    --page: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f6f2;
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.site-width {
+    width:  min(900px, 92%);
+    margin: 0 auto;
+}
+
+.site-header {
+    background: var(--page);
+    border-bottom: 4px solid var(--green);
+    padding: 22px 0 0;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 1.2;
+}
+
+.site-title a {
+    color: var(--teal);
+    text-decoration: none;
+}
+
+.site-tagline {
+    margin: 4px 0 16px;
+    color: var(--muted);
+}
+
+.main-nav {
+    display: flex;
+    gap: 24px;
+    border-top: 1px solid var(--line);
+    padding: 10px 0;
+}
+
+.main-nav a,
+a {
+    color: var(--link);
+}
+
+.main-nav a {
+    text-decoration: none;
+}
+
+.main-nav a:hover,
+a:hover {
+    text-decoration: underline;
+}
+
+main.site-width {
+    background: var(--page);
+    padding: 24px 30px 40px;
+    min-height: 55vh;
+}
+
+h2 {
+    color: var(--teal);
+    margin-top: 0.5em;
+}
+
+.intro {
+    max-width: 720px;
+}
+
+.image-placeholder {
+    min-height: 150px;
+    padding: 28px;
+    border: 1px dashed #91b6a8;
+    background: #f4faf1;
+    text-align: center;
+    color: var(--muted);
+}
+
+.image-placeholder p {
+    margin: 12px 0 4px;
+    font-weight: bold;
+}
+
+.post-list {
+    display: block;
+}
+
+.post-card {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.post-card h3 {
+    margin: 0 0 3px;
+    font-size: 1.15rem;
+}
+
+.post-meta {
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.post-excerpt {
+    margin: 4px 0;
+}
+
+.blog-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 20px 0;
+    padding: 12px;
+    background: #f4faf1;
+    border: 1px solid var(--line);
+}
+
+select {
+    padding: 6px 8px;
+    border: 1px solid #aeb9ae;
+    background: white;
+    font: inherit;
+}
+
+.article-wrap {
+    background: transparent !important;
+    padding: 20px 0 35px !important;
+}
+
+.back-link {
+    margin: 0 0 12px;
+}
+
+.article-paper {
+    /* The uploaded portrait PNG repeats vertically behind the article. */
+    background-image: url("../images/Background_Blog.png");
+    background-repeat: repeat-y;
+    background-position: top center;
+    background-size: 100% auto;
+    padding: 55px 13%;
+    min-height: 850px;
+    overflow-wrap: anywhere;
+}
+
+.article-paper h1 {
+    color: #315f57;
+    line-height: 1.25;
+}
+
+.article-date {
+    color: #526d65;
+    font-size: 0.9rem;
+}
+
+.article-body {
+    margin-top: 28px;
+}
+
+.article-body img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+}
+
+.article-body figure {
+    margin: 24px 0;
+}
+
+.article-body figcaption {
+    color: #555;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.site-footer {
+    padding: 14px 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+code {
+    background: #f0f2ef;
+    padding: 1px 4px;
+}
+
+@media (max-width: 600px) {
+    main.site-width {
+        padding: 20px 16px 30px;
+    }
+
+    .article-paper {
+        padding: 35px 10%;
+        background-size: auto 1000px;
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+    .blog-controls {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

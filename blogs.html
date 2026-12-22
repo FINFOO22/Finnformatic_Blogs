@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Finnformatics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/posts.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-width">
+            <h1 class="site-title"><a href="index.html">Finnformatics</a></h1>
+            <p class="site-tagline">Informatics, public health and other interests.</p>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="blogs.html" aria-current="page">Blog</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="site-width">
+        <h2>Blog</h2>
+        <p>Browse articles by category or change the order in which they appear.</p>
+
+        <div class="blog-controls">
+            <label for="category-filter">Category</label>
+            <select id="category-filter">
+                <option value="all">All categories</option>
+            </select>
+
+            <label for="sort-order">Sort</label>
+            <select id="sort-order">
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+            </select>
+        </div>
+
+        <div id="blog-list" class="post-list">
+            <p>Loading posts...</p>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-width">
+            <p>&copy; <span id="current-year"></span> Finnformatics</p>
+        </div>
+    </footer>
+</body>
+</html>
